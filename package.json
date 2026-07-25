@@ -1,0 +1,19 @@
+{
+  "name": "mini-tune",
+  "version": "1.0.0",
+  "description": "Self-hosted music streaming server (mini Spotify)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bootstrap-icons": "^1.13.1",
+    "colorthief": "^2.7.0",
+    "express": "^4.22.2",
+    "music-metadata": "^7.14.0",
+    "pinia": "^4.0.2",
+    "vue": "^3.5.40"
+  }
+}
